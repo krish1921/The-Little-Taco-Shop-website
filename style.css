@@ -1,6 +1,4 @@
-/* Google Font */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
-
 *{
     margin:0;
     padding:0;
@@ -14,9 +12,6 @@ body{
     color:#333;
     line-height:1.8;
 }
-
-/* Header */
-
 header{
     text-align:center;
     padding:40px 20px;
@@ -32,9 +27,6 @@ header h1{
     margin-bottom:25px;
     text-shadow:3px 3px 10px black;
 }
-
-/* Navbar */
-
 nav{
     margin-bottom:30px;
 }
@@ -64,9 +56,6 @@ nav a:hover{
     transform:translateY(-4px);
     box-shadow:0 10px 25px rgba(255,152,0,.5);
 }
-
-/* Hero Image */
-
 header img{
     width:320px;
     max-width:90%;
@@ -88,8 +77,6 @@ header p{
     font-weight:600;
     letter-spacing:1px;
 }
-
-/* Sections */
 
 #about,
 #menu,
@@ -142,8 +129,6 @@ summary{
     color:#d84315;
 }
 
-/* Table */
-
 table{
     width:100%;
     border-collapse:collapse;
@@ -174,22 +159,15 @@ tr:hover td{
     transform:scale(1.01);
 }
 
-/* Hours */
-
 #hours p{
     text-align:center;
     font-size:18px;
 }
-
-/* Contact */
-
 #contact p{
     text-align:center;
     font-size:18px;
     margin:10px 0;
 }
-
-/* Footer */
 
 footer{
     background:#222;
@@ -221,8 +199,6 @@ footer p:last-child{
     color:#ddd;
 }
 
-/* Horizontal Line */
-
 hr{
     border:none;
     height:2px;
@@ -230,8 +206,6 @@ hr{
     width:80%;
     margin:auto;
 }
-
-/* Scrollbar */
 
 ::-webkit-scrollbar{
     width:10px;
@@ -249,8 +223,6 @@ hr{
 ::-webkit-scrollbar-thumb:hover{
     background:#e65100;
 }
-
-/* Responsive */
 
 @media(max-width:768px){
 
