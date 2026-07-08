@@ -1,0 +1,281 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#fff7e6,#ffe8c7,#ffd89b);
+    color:#333;
+    line-height:1.8;
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:25px;
+    text-shadow:3px 3px 10px black;
+}
+
+/* Navbar */
+
+nav{
+    margin-bottom:30px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    padding:10px 22px;
+    border-radius:40px;
+    transition:.4s;
+    border:2px solid rgba(255,255,255,.4);
+    backdrop-filter:blur(8px);
+}
+
+nav a:hover{
+    background:#ff9800;
+    color:white;
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(255,152,0,.5);
+}
+
+/* Hero Image */
+
+header img{
+    width:320px;
+    max-width:90%;
+    height:auto;
+    border-radius:20px;
+    border:6px solid white;
+    margin-top:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+    transition:.5s;
+}
+
+header img:hover{
+    transform:scale(1.05) rotate(-2deg);
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.2rem;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+/* Sections */
+
+#about,
+#menu,
+#hours,
+#contact{
+    width:90%;
+    max-width:1100px;
+    margin:50px auto;
+    padding:35px;
+    border-radius:20px;
+    background:rgba(255,255,255,.7);
+    backdrop-filter:blur(12px);
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+#about:hover,
+#menu:hover,
+#hours:hover,
+#contact:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(0,0,0,.2);
+}
+
+h2{
+    text-align:center;
+    font-size:2.2rem;
+    color:#e65100;
+    margin-bottom:25px;
+}
+
+h3{
+    margin-top:25px;
+    color:#ff6f00;
+}
+
+/* Details */
+
+details{
+    margin-top:20px;
+    background:#fff3cd;
+    padding:18px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+summary{
+    font-size:18px;
+    font-weight:bold;
+    color:#d84315;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+th{
+    background:#ff9800;
+    color:white;
+    padding:16px;
+    font-size:18px;
+}
+
+td{
+    padding:16px;
+    text-align:center;
+    background:white;
+    transition:.3s;
+}
+
+tr:nth-child(even) td{
+    background:#fff7e6;
+}
+
+tr:hover td{
+    background:#ffe0b2;
+    transform:scale(1.01);
+}
+
+/* Hours */
+
+#hours p{
+    text-align:center;
+    font-size:18px;
+}
+
+/* Contact */
+
+#contact p{
+    text-align:center;
+    font-size:18px;
+    margin:10px 0;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:40px;
+}
+
+footer a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    background:#ff9800;
+    padding:12px 30px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.4s;
+}
+
+footer a:hover{
+    background:white;
+    color:#ff9800;
+    transform:translateY(-5px);
+}
+
+footer p:last-child{
+    margin-top:20px;
+    color:#ddd;
+}
+
+/* Horizontal Line */
+
+hr{
+    border:none;
+    height:2px;
+    background:linear-gradient(to right,transparent,#ff9800,transparent);
+    width:80%;
+    margin:auto;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ffe0b2;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff9800;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#e65100;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.2rem;
+}
+
+nav ul{
+    flex-direction:column;
+    align-items:center;
+}
+
+header img{
+    width:250px;
+}
+
+#about,
+#menu,
+#hours,
+#contact{
+    padding:25px;
+}
+
+table{
+    font-size:14px;
+}
+
+}
